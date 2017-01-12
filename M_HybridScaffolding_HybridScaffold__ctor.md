@@ -12,22 +12,6 @@ Initializes a new instance of the <a href="T_HybridScaffolding_HybridScaffold">H
 protected HybridScaffold()
 ```
 
-**VB**<br />
-``` VB
-Protected Sub New
-```
-
-**C++**<br />
-``` C++
-protected:
-HybridScaffold()
-```
-
-**F#**<br />
-``` F#
-new : unit -> HybridScaffold
-```
-
 
 ## See Also
 

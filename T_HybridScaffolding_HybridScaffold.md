@@ -15,22 +15,6 @@ The abstract class used for implmenting the overrides for pre and console execut
 public abstract class HybridScaffold
 ```
 
-**VB**<br />
-``` VB
-Public MustInherit Class HybridScaffold
-```
-
-**C++**<br />
-``` C++
-public ref class HybridScaffold abstract
-```
-
-**F#**<br />
-``` F#
-[<AbstractClassAttribute>]
-type HybridScaffold =  class end
-```
-
 The HybridScaffold type exposes the following members.
 
 

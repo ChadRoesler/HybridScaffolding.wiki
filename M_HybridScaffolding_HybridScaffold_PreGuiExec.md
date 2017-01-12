@@ -14,29 +14,6 @@ public virtual Form PreGuiExec(
 )
 ```
 
-**VB**<br />
-``` VB
-Public Overridable Function PreGuiExec ( 
-	mainForm As Form
-) As Form
-```
-
-**C++**<br />
-``` C++
-public:
-virtual Form^ PreGuiExec(
-	Form^ mainForm
-)
-```
-
-**F#**<br />
-``` F#
-abstract PreGuiExec : 
-        mainForm : Form -> Form 
-override PreGuiExec : 
-        mainForm : Form -> Form 
-```
-
 
 #### Parameters
 &nbsp;<dl><dt>mainForm</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/w4bcxb43" target="_blank">System.Windows.Forms.Form</a><br />The form to display.</dd></dl>

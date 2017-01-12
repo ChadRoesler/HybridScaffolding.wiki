@@ -14,29 +14,6 @@ public virtual void ConsoleMain(
 )
 ```
 
-**VB**<br />
-``` VB
-Public Overridable Sub ConsoleMain ( 
-	arguments As String()
-)
-```
-
-**C++**<br />
-``` C++
-public:
-virtual void ConsoleMain(
-	array<String^>^ arguments
-)
-```
-
-**F#**<br />
-``` F#
-abstract ConsoleMain : 
-        arguments : string[] -> unit 
-override ConsoleMain : 
-        arguments : string[] -> unit 
-```
-
 
 #### Parameters
 &nbsp;<dl><dt>arguments</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">System.String</a>[]<br />The console arguments.</dd></dl>

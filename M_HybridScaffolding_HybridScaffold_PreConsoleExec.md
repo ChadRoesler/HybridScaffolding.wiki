@@ -14,29 +14,6 @@ public virtual string[] PreConsoleExec(
 )
 ```
 
-**VB**<br />
-``` VB
-Public Overridable Function PreConsoleExec ( 
-	arguments As String()
-) As String()
-```
-
-**C++**<br />
-``` C++
-public:
-virtual array<String^>^ PreConsoleExec(
-	array<String^>^ arguments
-)
-```
-
-**F#**<br />
-``` F#
-abstract PreConsoleExec : 
-        arguments : string[] -> string[] 
-override PreConsoleExec : 
-        arguments : string[] -> string[] 
-```
-
 
 #### Parameters
 &nbsp;<dl><dt>arguments</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">System.String</a>[]<br />The console arguments.</dd></dl>

@@ -15,23 +15,6 @@ The executor of the scaffolding built.
 public static class HybridExecutor
 ```
 
-**VB**<br />
-``` VB
-Public NotInheritable Class HybridExecutor
-```
-
-**C++**<br />
-``` C++
-public ref class HybridExecutor abstract sealed
-```
-
-**F#**<br />
-``` F#
-[<AbstractClassAttribute>]
-[<SealedAttribute>]
-type HybridExecutor =  class end
-```
-
 The HybridExecutor type exposes the following members.
 
 

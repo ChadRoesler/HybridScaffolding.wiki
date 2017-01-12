@@ -12,26 +12,6 @@ Returns and Sets the determined runtype.
 public RunTypes RunType { get; }
 ```
 
-**VB**<br />
-``` VB
-Public ReadOnly Property RunType As RunTypes
-	Get
-```
-
-**C++**<br />
-``` C++
-public:
-property RunTypes RunType {
-	RunTypes get ();
-}
-```
-
-**F#**<br />
-``` F#
-member RunType : RunTypes with get
-
-```
-
 
 #### Property Value
 Type: <a href="T_HybridScaffolding_RunTypes">RunTypes</a>
