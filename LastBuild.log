@@ -1,23 +1,23 @@
 <?xml version="1.0" encoding="utf-8"?>
-<shfbBuild product="Sandcastle Help File Builder and Tools" version="2016.9.17.0" projectFile="C:\Users\Chad.Roesler\Documents\SandCastles\Hybrid Scaffolding.shfbproj" started="1/12/2017 11:39:27 AM">
+<shfbBuild product="Sandcastle Help File Builder and Tools" version="2016.9.17.0" projectFile="C:\Users\Chad.Roesler\Documents\SandCastles\Hybrid Scaffolding\HybridScaffolding.shfbproj" started="3/2/2017 4:12:54 PM">
 <buildStep step="Initializing">
 Finding tools...
 The Sandcastle tools are located in &#39;C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\&#39;
 Locating components in the following folder(s):
-    C:\Users\Chad.Roesler\Documents\SandCastles
+    C:\Users\Chad.Roesler\Documents\SandCastles\Hybrid Scaffolding
     C:\ProgramData\EWSoftware\Sandcastle Help File Builder\Components and Plug-Ins\
     C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\
 Using framework reflection data for &#39;.NET Framework 4.5&#39; located in &#39;C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\Data\.NETFramework&#39;
 Using presentation style &#39;Markdown&#39; located in &#39;C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown&#39;
 -------------------------------
 Clearing any prior web/markdown output...
-    Did not delete folder &#39;C:\ChadRoesler_Git\HybridScaffolding.wiki\.git&#39; as it contains read-only or hidden folders/files
+    Ignoring read-only/hidden folder C:\ChadRoesler_Git\HybridScaffolding.wiki\.git
 </buildStep>
 <buildStep step="ValidatingDocumentationSources">
 Validating and copying documentation source information
-Source: C:\ChadRoesler_Git\HybridScaffolding\HybridScaffolding\HybridScaffolding\bin\Release\HybridScaffolding.XML
 Source: C:\ChadRoesler_Git\HybridScaffolding\HybridScaffolding\HybridScaffolding\bin\Release\HybridScaffolding.dll
     Found assembly &#39;C:\ChadRoesler_Git\HybridScaffolding\HybridScaffolding\HybridScaffolding\bin\Release\HybridScaffolding.dll&#39;
+Source: C:\ChadRoesler_Git\HybridScaffolding\HybridScaffolding\HybridScaffolding\bin\Release\HybridScaffolding.xml
 
 References to include (excluding framework assemblies):
     HybridScaffolding
@@ -31,12 +31,12 @@ Generating shared content files (en-US, English (United States))...
 </buildStep>
 <buildStep step="GenerateApiFilter">
 Generating API filter for MRefBuilder...
-    Last step completed in 00:00:00.0000
+    Last step completed in 00:00:00.0010
 </buildStep>
 <buildStep step="GenerateReflectionInfo">
 Generating reflection information...
 [C:\Windows\Microsoft.NET\Framework64\v4.0.30319\MSBuild.exe - GenerateRefInfo.proj]
-Build started 1/12/2017 11:39:28 AM.
+Build started 3/2/2017 4:12:55 PM.
 Project &quot;C:\ChadRoesler_Git\HybridScaffolding.wiki\Working\GenerateRefInfo.proj&quot; on node 1 (default targets).
 PrepareForBuild:
   Creating directory &quot;obj\Debug\&quot;.
@@ -56,13 +56,13 @@ Done Building Project &quot;C:\ChadRoesler_Git\HybridScaffolding.wiki\Working\Ge
 
 Build succeeded.
 
-Time Elapsed 00:00:01.52
-    Last step completed in 00:00:02.0589
+Time Elapsed 00:00:00.90
+    Last step completed in 00:00:01.1080
 </buildStep>
 <buildStep step="TransformReflectionInfo">
 Transforming reflection output...
 [C:\Windows\Microsoft.NET\Framework64\v4.0.30319\MSBuild.exe - TransformManifest.proj]
-Build started 1/12/2017 11:39:30 AM.
+Build started 3/2/2017 4:12:56 PM.
 Project &quot;C:\ChadRoesler_Git\HybridScaffolding.wiki\Working\TransformManifest.proj&quot; on node 1 (default targets).
 TransformManifest:
   XslTransform (v2016.9.17.0)
@@ -82,12 +82,12 @@ Done Building Project &quot;C:\ChadRoesler_Git\HybridScaffolding.wiki\Working\Tr
 
 Build succeeded.
 
-Time Elapsed 00:00:00.99
-    Last step completed in 00:00:01.3861
+Time Elapsed 00:00:00.54
+    Last step completed in 00:00:00.7300
 </buildStep>
 <buildStep step="GenerateNamespaceSummaries">
 Generating namespace summary information...
-    Last step completed in 00:00:00.0040
+    Last step completed in 00:00:00.0070
 </buildStep>
 <buildStep step="CopyAdditionalContent">
 Copying additional content files...
@@ -101,7 +101,7 @@ Merging conceptual and additional tables of contents...
 <buildStep step="GenerateIntermediateTableOfContents">
 Generating intermediate table of contents file...
 [C:\Windows\Microsoft.NET\Framework64\v4.0.30319\MSBuild.exe - GenerateIntermediateTOC.proj]
-Build started 1/12/2017 11:39:31 AM.
+Build started 3/2/2017 4:12:57 PM.
 Project &quot;C:\ChadRoesler_Git\HybridScaffolding.wiki\Working\GenerateIntermediateTOC.proj&quot; on node 1 (default targets).
 GenerateIntermediateTOC:
   XslTransform (v2016.9.17.0)
@@ -112,26 +112,26 @@ Done Building Project &quot;C:\ChadRoesler_Git\HybridScaffolding.wiki\Working\Ge
 
 Build succeeded.
 
-Time Elapsed 00:00:00.65
+Time Elapsed 00:00:00.19
 Generating conceptual content intermediate TOC file...
-    Last step completed in 00:00:01.1311
+    Last step completed in 00:00:00.3900
 </buildStep>
 <buildStep step="CreateBuildAssemblerConfigs">
 Creating Sandcastle configuration files...
     sandcastle.config
-    Last step completed in 00:00:00.2090
+    Last step completed in 00:00:00.1910
 </buildStep>
 <buildStep step="MergeCustomConfigs">
 Merging custom build component configurations
 C:\ChadRoesler_Git\HybridScaffolding.wiki\Working\sandcastle.config
   Updating reference topic configurations.
   No conceptual content.  Removing conceptual content components.
-    Last step completed in 00:00:00.0020
+    Last step completed in 00:00:00.0040
 </buildStep>
 <buildStep step="BuildTopics">
 Building help topics...
 [C:\Windows\Microsoft.NET\Framework64\v4.0.30319\MSBuild.exe - BuildTopics.proj]
-Build started 1/12/2017 11:39:32 AM.
+Build started 3/2/2017 4:12:57 PM.
 Project &quot;C:\ChadRoesler_Git\HybridScaffolding.wiki\Working\BuildTopics.proj&quot; on node 1 (default targets).
 BuildTopics:
   BuildAssembler (v2016.9.17.0)
@@ -146,12 +146,12 @@ Done Building Project &quot;C:\ChadRoesler_Git\HybridScaffolding.wiki\Working\Bu
 
 Build succeeded.
 
-Time Elapsed 00:00:10.16
-    Last step completed in 00:00:10.6446
+Time Elapsed 00:00:09.69
+    Last step completed in 00:00:10.0124
 </buildStep>
 <buildStep step="CombiningIntermediateTocFiles">
 Combining conceptual and API intermediate TOC files...
-    Last step completed in 00:00:00.0040
+    Last step completed in 00:00:00.0060
 </buildStep>
 <buildStep step="CopyStandardHelpContent">
 Copying standard help content...
@@ -196,11 +196,11 @@ C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyle
 C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\static.gif -&gt; C:\ChadRoesler_Git\HybridScaffolding.wiki\Working\Output\Markdown\media\static.gif
 C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\xna.gif -&gt; C:\ChadRoesler_Git\HybridScaffolding.wiki\Working\Output\Markdown\media\xna.gif
 C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\MarkdownContent\_Footer.md -&gt; C:\ChadRoesler_Git\HybridScaffolding.wiki\Working\Output\Markdown\_Footer.md
-    Last step completed in 00:00:00.1010
+    Last step completed in 00:00:00.1240
 </buildStep>
 <buildStep step="GenerateHelpFormatTableOfContents">
 Executing informational Generate Table of Contents build step for plug-ins (not used for Markdown)
-    Last step completed in 00:00:00.0000
+    Last step completed in 00:00:00.0010
 </buildStep>
 <buildStep step="GenerateHelpProject">
 Executing informational Generate Help Project build step for plug-ins (not used for Markdown)
@@ -212,15 +212,15 @@ Generating markdown content...
   Finished generating 13 topics
   Copying content to output folder...
   Finished copying 56 files
-    Last step completed in 00:00:01.4051
+    Last step completed in 00:00:00.4820
 </buildStep>
 <buildStep step="CleanIntermediates">
 Removing intermediate files...
-    Last step completed in 00:00:00.0310
+    Last step completed in 00:00:00.0400
 </buildStep>
 <buildStep step="Completed">
 
-Build completed successfully at 1/12/2017 11:39:44 AM.  Total time: 00:00:17.5717
+Build completed successfully at 3/2/2017 4:13:08 PM.  Total time: 00:00:13.6655
 
 </buildStep>
 </shfbBuild>

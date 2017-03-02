@@ -5,7 +5,7 @@ The <a href="T_HybridScaffolding_HybridExecutor">HybridExecutor</a> type exposes
 
 
 ## Methods
-&nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public method](https://raw.githubusercontent.com/ChadRoesler/HybridScaffolding/master/WikiMedia/pubmethod.gif "Public method")![Static member](https://raw.githubusercontent.com/ChadRoesler/HybridScaffolding/master/WikiMedia/static.gif "Static member")</td><td><a href="M_HybridScaffolding_HybridExecutor_DispatchExecutor">DispatchExecutor</a></td><td>
+&nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_HybridScaffolding_HybridExecutor_DispatchExecutor">DispatchExecutor</a></td><td>
 Determines the run type and executes the built scaffold appropriately.</td></tr></table>&nbsp;
 <a href="#hybridexecutor-methods">Back to Top</a>
 
