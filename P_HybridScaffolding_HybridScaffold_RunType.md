@@ -3,7 +3,7 @@
 
 Returns and Sets the determined runtype.
 
-**Namespace:**&nbsp;<a href="N_HybridScaffolding">HybridScaffolding</a><br />**Assembly:**&nbsp;HybridScaffolding (in HybridScaffolding.dll) Version: 1.0.6.0 (1.0.6.0)
+**Namespace:**&nbsp;<a href="N_HybridScaffolding">HybridScaffolding</a><br />**Assembly:**&nbsp;HybridScaffolding (in HybridScaffolding.dll) Version: 1.0.7.0 (1.0.7.0)
 
 ## Syntax
 
